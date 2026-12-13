@@ -1,0 +1,7 @@
+# 本地验证截图，不发布
+shots/
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+*.log
